@@ -1,0 +1,21 @@
+﻿id,url,text,label
+data_1,https://tolkiengateway.net/wiki/Gandalf,The name Gandalf was instead used for the character known as Thorin in the published works.,name
+data_11,https://tolkiengateway.net/wiki/Samwise_Gamgee,"When Frodo sailed on the White Ship, at the end of the Third Age, Sam inherited Bag End and was entrusted the Red Book of Westmarch.",event_other
+data_12,https://tolkiengateway.net/wiki/Gollum,When he first came into the service of Frodo Baggins his Slinker side was more prominent but the closer they got to the Black Gate the more the Stinker side started to take over and Slinker became more like Stinker and Sam started using the name to generally refer to Gollum.,characteristic
+data_13,https://tolkiengateway.net/wiki/Smaug,"Only Thrór, King under the Mountain, and his son Thráin II managed to escape by using the secret side-door (Thrór later gave the key to the secret door and a map of the Lonely Mountain to Thráin), while Thorin Oakenshield was one of the few dwarves who were not inside the mountain at the time of the Attack.",event_conflict
+data_17,https://tolkiengateway.net/wiki/Tom_Bombadil,"Tom looked like an old man who was taller and heavier than a Hobbit, but not quite tall enough for a man.",characteristic
+data_18,https://tolkiengateway.net/wiki/Gil-galad,"Gil-galad was the last heir of the kings of the Noldor in exile, and acknowledged as High King of the Elves of the West.",characteristic
+data_19,https://tolkiengateway.net/wiki/Éomer,At the end of the next day they caught sight of the Orcs at the border of Fangorn Forest.,event_conflict
+data_21,https://tolkiengateway.net/wiki/Radagast,"Saruman, when talking to Gandalf, mocked Radagast by calling him ""Radagast the Bird-tamer"", ""Radagast the Simple"", and ""Radagast the Fool"".",name
+data_22,https://tolkiengateway.net/wiki/Boromir,Aragorn and Legolas sang the Song of Boromir while they set his funeral boat adrift on the Anduin.,event_other
+data_23,https://tolkiengateway.net/wiki/Celeborn,"There, Celeborn and Galadriel met, fell in love, and were soon betrothed.",event_other
+data_24,https://tolkiengateway.net/wiki/Finrod,"His mother-name was Ingoldo, which was also the mother-name of his father Finarfin.",name
+data_26,https://tolkiengateway.net/wiki/Balin,"They managed to find many old treasures such as Durin's Axe, helm, mithril, and armouries.",event_other
+data_29,https://tolkiengateway.net/wiki/Dwalin,The company were then chased by Wargs and they rushed into the trees.,event_conflict
+data_30,https://tolkiengateway.net/wiki/Faramir,He also defeated the remaining enemies and cleansed the Morgul Vale.,event_conflict
+data_31,https://tolkiengateway.net/wiki/Glóin,"Glóin was a dwarf of Durin's Folk, the son of Gróin, the brother of Óin, and the father of Gimli of the Fellowship of the Ring.",characteristic
+data_34,https://tolkiengateway.net/wiki/Durin's_Bane,"At once, the Wizard Gandalf warned the members of the Fellowship that this creature was beyond them, commanding them to leave while he faced it.",event_conflict
+data_35,https://tolkiengateway.net/wiki/Théoden,"On Gríma's orders, Éomer was arrested and imprisoned for his disobedience.",event_conflict
+data_39,https://tolkiengateway.net/wiki/Lúthien,"The idea that the name Tinúviel was given to her by Beren emerged in the early Lays of Beleriand, along with her birth name Lúthien (although at first Tolkien tentatively gave her the birth name of Melilot).",name
+data_43,https://tolkiengateway.net/wiki/Varda,Varda bequeathed to them such light and power that they outshone the ancient stars.,event_other
+data_48,https://tolkiengateway.net/wiki/Mouth_of_Sauron,He was a tall man that was robed in black and wore a high helm.,characteristic
